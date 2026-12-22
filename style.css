@@ -1,0 +1,179 @@
+
+.heading
+{
+    display: flex; 
+    align-items: center;
+    background-color: skyblue;
+    padding: 20px 30px;
+    margin:0;
+    gap: 10px;
+}
+.logo
+{
+    width:100px;
+    height:100px;
+    left: 20px;
+    border-radius: 20px;
+}
+
+.navigationbar
+{
+    display: flex;
+    background-color: skyblue;
+    padding: -200px;
+    border-radius: circle;
+    gap: 90px;
+    padding: 35px 200px;
+}
+
+.navigationbar a
+{
+     text-decoration: none;
+     font-weight: 600;
+     padding: -5px 25px; 
+}
+
+.home
+{
+    padding: 60px;
+    text-align: center;
+    background-color: rgb(161, 169, 195) ;
+}
+
+.button              
+{
+    padding: 20px; 
+    display: flex;
+    border-radius: circle;
+    justify-content: center;
+    gap: 16px;
+    font-weight: 20px;
+
+}
+
+.course-list
+{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);   
+    gap: 24px;
+    border-radius: 10px;
+}
+.course-card
+{
+    display: flex;
+    flex-direction: column;
+    padding: 12px;
+    border: 1px solid #e4e5ec;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+
+}
+.fullstack
+{
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.course-info
+{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-top: auto;     
+    font-size: 12px;
+    color: #595c73;
+}
+.mentor
+{
+    margin: 0 0 16px;
+    font-size: 13px;
+    color: #6a6f73;
+    font-weight: 700;
+}
+.badge
+{
+    padding: 5px 8px;
+    border-radius: 4px;
+    font-weight: 700;
+}
+.premium
+{
+    background-color: #1d4ed8;
+    color: #ffffff;
+}
+.price
+{
+    margin: 14px 0 0;
+    font-weight: 700;
+    color: #2a2b3f;
+}
+.star
+{
+    color: #c4710d;
+}
+.rating-count
+{
+    padding: 4px 6px;
+    border: 1px solid #d1d2e0;
+    border-radius: 4px;
+}
+.site-footer
+{
+    margin-top: auto;     
+    padding: 40px 30px 0;
+    background-color: #1c2b4a;
+    color: #d5deea;
+}
+.footer-content
+{
+    display: grid;
+    grid-template-columns: 2fr 1fr 1.5fr 1.5fr;
+    gap: 30px;
+}
+.footer-brand
+{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.footer-brand img
+{
+    width: 60px;
+    height: 60px;
+    border-radius: 12px;
+}
+.footer-col h3,
+.footer-col h4
+{
+    margin: 0 0 12px;
+    color: #ffffff;
+}
+.footer-brand h3
+{
+    margin: 0;
+}
+.footer-col p
+{
+    margin: 10px 0;
+    font-size: 14px;
+}
+.footer-col a
+{
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #d5deea;
+    text-decoration: none;
+}
+
+.copyright
+{
+    margin: 30px 0 0;
+    padding: 16px 0;
+    border-top: 1px solid #3a4a6b;
+    text-align: center;
+    font-size: 13px;
+}
